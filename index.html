@@ -1,1 +1,125 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Vivek Yadav | Python Backend Developer</title>
+<meta name="claude:search" content="Personal portfolio of Vivek Yadav, a fresher Python backend developer. Shows FastAPI, PostgreSQL, Redis and Docker projects, an internship building REST APIs, education and GitHub and LeetCode links. Developer portfolio, resume website.">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Schibsted+Grotesk:wght@400;500;700&family=JetBrains+Mono:wght@400;500&display=swap">
+<style>
+:root{--bg:#f2f5f7;--ink:#13202b;--mute:#53636f;--line:#d3dce2;--acc:#0b6b8a;--code:#13202b;--codeink:#d8e6ee;--key:#7fd0e8;--str:#f2c98a;
+box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){color-scheme:dark;--bg:#0f1a22;--ink:#e6eef3;--mute:#9bacb8;--line:#25384a;--acc:#6cc4e0;--code:#0a1218;}}
+:root[data-theme="dark"]{color-scheme:dark;--bg:#0f1a22;--ink:#e6eef3;--mute:#9bacb8;--line:#25384a;--acc:#6cc4e0;--code:#0a1218}
+html{scroll-padding-top:env(safe-area-inset-top,0px)}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font:400 17px/1.6 "Schibsted Grotesk",system-ui,-apple-system,"Segoe UI",sans-serif}
+main{max-width:860px;margin:0 auto;padding:56px 22px 72px}
+a{color:var(--acc);text-underline-offset:3px}
+a:focus-visible{outline:2px solid var(--acc);outline-offset:3px}
+h1{font-size:clamp(40px,8vw,64px);line-height:1.02;letter-spacing:-.03em;margin:0 0 18px;font-weight:700}
+h2{font-size:24px;letter-spacing:-.01em;margin:64px 0 8px;font-weight:700}
+h3{font-size:19px;margin:0 0 4px;font-weight:700}
+p{margin:0 0 12px;max-width:66ch}
+.hero{display:grid;grid-template-columns:1.1fr 1fr;gap:36px;align-items:center}
+.lead{font-size:20px;color:var(--mute)}
+.links{display:flex;flex-wrap:wrap;gap:8px 22px;margin-top:20px;font-weight:500}
+pre{margin:0;background:var(--code);color:var(--codeink);padding:18px 20px;border-radius:8px;font:400 14px/1.65 "JetBrains Mono",ui-monospace,Menlo,monospace;overflow-x:auto}
+pre .k{color:var(--key)}pre .s{color:var(--str)}pre .h{color:#8aa0ae}
+.row{border-top:1px solid var(--line);padding:22px 0}
+.row:last-child{border-bottom:1px solid var(--line)}
+.meta{color:var(--mute);font-size:15px;margin:0 0 10px}
+.tags{display:flex;flex-wrap:wrap;gap:6px;margin:12px 0 0;padding:0;list-style:none}
+.tags li{border:1px solid var(--line);border-radius:4px;padding:2px 9px;font-size:14px;color:var(--mute)}
+ul.plain{margin:0;padding-left:20px}ul.plain li{margin:4px 0;max-width:66ch}
+dl{margin:0;display:grid;grid-template-columns:150px 1fr;gap:10px 18px}
+dt{font-weight:700}dd{margin:0;color:var(--mute)}
+@media(max-width:720px){.hero{grid-template-columns:1fr}dl{grid-template-columns:1fr;gap:0}dd{margin-bottom:12px}main{padding-top:36px}}
+</style>
+</head>
+<body>
+<main>
+<section class="hero">
+<div>
+<h1>Vivek Yadav</h1>
+<p class="lead">Python backend developer. I build REST APIs with FastAPI, PostgreSQL, Redis and Docker, and I have solved 460+ problems on LeetCode.</p>
+<p>B.E. student in Electronics and Communication Engineering at SLIET, graduating 2027. Interned in 2026 building REST APIs. Looking for a backend or full-stack role.</p>
+<div class="links">
+<a href="https://github.com/vivekyadav4545">GitHub</a>
+<a href="https://leetcode.com/u/vivekyadav4545/">LeetCode</a>
+<a href="mailto:vy959818@gmail.com">vy959818@gmail.com</a>
+<a href="tel:+917269046006">+91 72690 46006</a>
+</div>
+</div>
+<pre aria-label="Summary shown as an API response"><span class="h">GET /vivek   200 OK</span>
+{
+  <span class="k">"role"</span>: <span class="s">"Backend developer"</span>,
+  <span class="k">"language"</span>: <span class="s">"Python"</span>,
+  <span class="k">"framework"</span>: <span class="s">"FastAPI"</span>,
+  <span class="k">"database"</span>: <span class="s">"PostgreSQL"</span>,
+  <span class="k">"cache"</span>: <span class="s">"Redis"</span>,
+  <span class="k">"deploy"</span>: <span class="s">"Docker"</span>,
+  <span class="k">"leetcode"</span>: <span class="s">"460+"</span>
+}</pre>
+</section>
 
+<h2>Projects</h2>
+<div>
+<div class="row">
+<h3>Task Manager API</h3>
+<p class="meta"><a href="https://github.com/vivekyadav4545/task-manager-api">Source on GitHub</a></p>
+<p>A task management backend with JWT authentication. Redis caching on read endpoints (cache-aside, cleared when data changes) and per-IP rate limiting that returns 429 when the limit is hit. Runs with Docker Compose and has Pytest tests.</p>
+<ul class="tags"><li>FastAPI</li><li>PostgreSQL</li><li>Redis</li><li>JWT</li><li>Docker</li><li>Pytest</li></ul>
+</div>
+<div class="row">
+<h3>Multi-Agent RAG Deep Research System</h3>
+<p>A lead agent plans a research question and splits it across parallel sub-agents that search the web and academic papers. A citation agent verifies the sources, a learnings database keeps what was found, and a quiz agent coaches on weak points. Evaluated against a single-agent RAG baseline.</p>
+<ul class="tags"><li>Python</li><li>LangChain</li><li>Groq</li><li>ChromaDB</li><li>SQLite</li><li>Tool calling</li></ul>
+</div>
+<div class="row">
+<h3>Real-Time Chat API</h3>
+<p class="meta"><a href="https://github.com/vivekyadav4545/realtime-chat-api">Source on GitHub</a></p>
+<p>A chat backend where users join rooms and messages are broadcast live over WebSockets, with JWT authentication and Pytest tests.</p>
+<ul class="tags"><li>FastAPI</li><li>WebSockets</li><li>PostgreSQL</li><li>JWT</li><li>Pytest</li></ul>
+</div>
+</div>
+
+<h2>Experience</h2>
+<div class="row">
+<h3>Software Development Intern, DIRACERP Solution Pvt. Ltd.</h3>
+<p class="meta">June to July 2026</p>
+<ul class="plain">
+<li>Built REST APIs with FastAPI and SQLAlchemy ORM.</li>
+<li>Managed database schema changes with Alembic migrations on PostgreSQL.</li>
+</ul>
+</div>
+
+<h2>Skills</h2>
+<dl>
+<dt>Languages</dt><dd>Python, C++, SQL</dd>
+<dt>Backend</dt><dd>FastAPI, REST APIs, WebSockets, SQLAlchemy, Alembic, JWT</dd>
+<dt>Data and tools</dt><dd>PostgreSQL, Redis, Docker, Git, Pytest</dd>
+<dt>Fundamentals</dt><dd>DSA, OOP, Operating Systems, Computer Networks, DBMS</dd>
+</dl>
+
+<h2>More on GitHub</h2>
+<div>
+<div class="row"><a href="https://github.com/vivekyadav4545/Patient-Management-API">Patient-Management-API</a> and <a href="https://github.com/vivekyadav4545/posts-management-fastapi">posts-management-fastapi</a>, two more FastAPI backends.</div>
+<div class="row"><a href="https://github.com/vivekyadav4545/smart-ride-booking-system-c-">Smart ride booking system</a>: a graph-based system in C++ that uses BFS to find the nearest driver, with OOP design and the STL.</div>
+<div class="row"><a href="https://github.com/vivekyadav4545/file-system-simulator">File system simulator</a>: a tree-based file system in C++.</div>
+</div>
+
+<h2>Education and achievements</h2>
+<div class="row">
+<h3>B.E. Electronics and Communication Engineering</h3>
+<p class="meta">Sant Longowal Institute of Engineering and Technology, Sangrur, Punjab. 2023 to 2027. CGPA 8.17/10 through 6th semester.</p>
+<ul class="plain">
+<li>Selected for the Mera Swaraj education program scholarship.</li>
+<li>Solved 460+ LeetCode problems.</li>
+</ul>
+</div>
+</main>
+</body>
+</html>
